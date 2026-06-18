@@ -1,0 +1,3 @@
+The ESPNOWReceive is loaded into the ESP32 on the drone
+The ESPNOWSend is loaded into the ESP32 on the controller
+The ESPNOWDebug is loaded into an ESP32 that is connected to a seperate computer to do PID tuning and debugging.
